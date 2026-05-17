@@ -1,10 +1,10 @@
-variable "cidr_block" {
-  description = "CIDR block for the VPC"
+variable "bucket_name" {
+  description = "Globally unique name for the S3 bucket"
   type        = string
 }
 
-variable "vpc_name" {
-  description = "Name tag for the VPC"
+variable "environment" {
+  description = "Environment name (dev, uat, prod) — controls versioning and force_destroy"
   type        = string
 }
 
